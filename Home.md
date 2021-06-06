@@ -1,2 +1,2 @@
 ## Welcome to the Libraryrn-flutter wiki!
-* [functional requirements](/functionalreq)
+* [functional requirements](/denpufa/Libraryrn-flutter/wiki/functionalreq)
