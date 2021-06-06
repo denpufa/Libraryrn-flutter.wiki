@@ -1,2 +1,2 @@
 ## Welcome to the Libraryrn-flutter wiki!
-* [functional requirements](/rf)
+* [functional requirements](/functionalreq)
